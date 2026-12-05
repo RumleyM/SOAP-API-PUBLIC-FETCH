@@ -1,0 +1,5 @@
+For this assignment I recreated the lesson's SOAP client with Zeep and changed it to ask about Ethiopia, my home country. The client prints the result in two forms, the raw XML response and the parsed Python object. I added validation in two layers: Pydantic models that check the structure of the response, and my own rules with a custom exception that check the values, like the phone code being between 1 and 999. I also wrapped the client in a Flask service with a GET endpoint for live lookups and a POST endpoint that validates new records.
+
+The biggest surprise was that the CountryInfoService would not connect from my network. I added a fallback to the Calculator service from the same course list, which worked and let me see a real SOAP fault handled. Port 5000 was also already being used on my machine, so the Flask service runs on port 5002.
+
+Building this helped me understand how SOAP and WSDL work next to the REST APIs from the earlier modules, and why validation matters when data moves between systems. I would like to learn more about how services like this are secured.
