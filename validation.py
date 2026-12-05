@@ -1,14 +1,7 @@
 # Validation rules for the data the SOAP service returns.
-# Four columns of the FullCountryInfo response are checked:
-#   sISOCode          - exactly two uppercase letters (ET, US)
-#   sPhoneCode        - a number from 1 to 999
-#   sCapitalCity      - starts with a capital letter
-#   sCurrencyISOCode  - exactly three uppercase letters (ETB)
-# When a check fails, a custom exception is raised with the invalid
-# value and the condition it was expected to meet. The main program
-# handles it and prints a user friendly message.
-# Run this file on its own (python validation.py) for a demo with
-# one valid and two invalid records.
+# Four columns are checked: sISOCode, sPhoneCode, sCapitalCity,
+# sCurrencyISOCode. A failed check raises a custom exception
+# with the invalid value and the expected condition.
 
 import re
 

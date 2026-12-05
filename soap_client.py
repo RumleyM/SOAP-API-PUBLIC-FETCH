@@ -1,18 +1,9 @@
-# SOAP client built with Zeep, based on the lesson example
-# "Build a Simple SOAP Client in Python that Turns the XML Reply
-# into Native Python Objects".
-#
-# My changes from the example:
-# 1. I ask about Ethiopia (ET), my home country, instead of the
-#    example's default country.
-# 2. The program prints the main result in two forms: the raw XML
-#    response and the parsed Python object.
-# 3. The returned data is validated before it is used. models.py
-#    checks the structure and validation.py checks the values.
-#
-# The client tries the CountryInfoService first. If that service
-# cannot be reached, it says so and uses the Calculator service
-# from the same course list instead, so the run still works.
+# My changes from the lesson example: I ask about Ethiopia (ET),
+# my home country, the results print as raw XML and as a parsed
+# object, and the returned data is validated before it is used
+# (models.py checks the structure, validation.py the values).
+# If the CountryInfoService cannot be reached, the client uses
+# the Calculator service from the same course list instead.
 
 import sys
 

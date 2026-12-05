@@ -1,8 +1,5 @@
 # Pydantic models for the CountryInfoService responses.
-# The models match the types in the service's WSDL. soap_client.py
-# uses them to check live responses, and running this file on its own
-# (python models.py) demos one valid response being accepted and two
-# invalid ones being rejected.
+# soap_client.py uses them to check live responses.
 
 from typing import List
 

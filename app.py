@@ -1,19 +1,3 @@
-# Flask service for the SOAP client.
-# It serves the client's result over HTTP, so a browser or an API
-# client can use the country data without speaking SOAP itself.
-#
-#   GET  /                 a short guide to the endpoints
-#   GET  /soap?code=ET     live country lookup. Returns the parsed
-#                          data as JSON, the raw XML, and the
-#                          validation result.
-#   POST /soap/validate    send a country record as JSON and get it
-#                          checked by the same validation rules.
-#                          200 when valid, 400 with the reason when not.
-#
-# Run: python app.py   (listens on http://127.0.0.1:5002)
-# Port 5002 because port 5000 was already being used on my
-# machine by another app, the same problem I had in Module 4.
-
 from flask import Flask, jsonify, request
 from requests.exceptions import RequestException
 from zeep.exceptions import Fault, TransportError
